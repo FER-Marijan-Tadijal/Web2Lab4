@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+html { color-scheme: light dark; }
+body { width: 70em; margin: 0 auto;
+font-family: Tahoma, Verdana, Arial, sans-serif; }
+#holder { display: grid; grid-template-columns: repeat(12, 1fr); max-width: 100%; }
+img {width: 100%}
+</style>
+</head>
+<body>
+<h1>Welcome to my HTTP/2 testpage!</h1>
+<p>This page exists to show the superior speed of HTTP2! Please observe how much faster these tiles load in http2.</p>
+
+<div id="holder">
+</div>
+</body>
+<script>
+const holder = document.getElementById('holder');
+for (let i = 1; i <= 240; i++) {
+    const newImg = document.createElement('img');
+    newImg.src = "Tile.png?whatever=" + i;
+    holder.appendChild(newImg);
+}
+</script>
+</html>
